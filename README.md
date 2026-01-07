@@ -1,4 +1,4 @@
-# abnormal_behaviour_detection
+# Abnormal_behaviour_detection
 
 Hello! Welcome to my project titled **"abnormal_behaviour_detection"**. As the name suggests, it is a Image Classification task that detects abnormal behaviour of people. It is a multiclass classification task consisting of the classes normal, smoking and spitting.
 
